@@ -9,11 +9,11 @@ import java.io.IOException;
 final class BundledAzaan {
     static final String ASSET = "azaan/nizar_al_qatari.mp3";
     /*
-     * Skip 40 seconds of the pinned bundled recording, as requested:
+     * Skip 39 seconds of the pinned bundled recording, as requested:
      * The offset applies only to the bundled audio.
      * Do not change the start of user-imported recordings.
      */
-    static final long START_AFTER_INTRO_MS = 40_000L;
+    static final long START_AFTER_INTRO_MS = 39_000L;
     private BundledAzaan() {}
     static boolean available(Context context) {
         try (AssetFileDescriptor file = context.getAssets().openFd(ASSET)) {
